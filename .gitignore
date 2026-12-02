@@ -1,0 +1,7 @@
+# build output
+spcomb.dll
+spcomb.def
+
+# node / logs
+node_modules/
+*.log
